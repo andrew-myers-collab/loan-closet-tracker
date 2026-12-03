@@ -1,5 +1,7 @@
 # loan-closet-tracker
 
+[![ci](https://github.com/andrew-myers-collab/loan-closet-tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/loan-closet-tracker/actions/workflows/ci.yml)
+
 A volunteer loan closet lends walkers, wheelchairs, and shower chairs. When a paper log is the only control, an item can go to the next person without cleaning or a check. This tool records each loan and return. It does not let an item go out again until the cleaning and inspection steps for that return are recorded. It uses Python 3.12+ and the standard library only (`sqlite3`), and keeps everything in one local file.
 
 ## Quick start
