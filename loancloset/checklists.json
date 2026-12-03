@@ -1,0 +1,22 @@
+{
+  "walker": {
+    "clean": ["wipe frame and handles", "wipe grips", "wipe feet and wheels", "dry"],
+    "inspect": ["legs lock at every height", "tips are not worn", "no cracks or bends", "wheels turn"]
+  },
+  "wheelchair": {
+    "clean": ["wipe frame and armrests", "wipe seat and back", "wipe wheels and push handles", "wipe footrests", "dry"],
+    "inspect": ["brakes hold", "tires keep their shape", "seat and back are not torn", "footrests fold and lock", "no cracks or bends"]
+  },
+  "shower chair": {
+    "clean": ["wipe seat and back", "wipe legs and feet", "wipe handles", "dry"],
+    "inspect": ["legs lock at every height", "rubber feet are not worn", "seat and back are firm", "no cracks or rust"]
+  },
+  "crutches": {
+    "clean": ["wipe shafts", "wipe grips and pads", "wipe tips", "dry"],
+    "inspect": ["height pins lock", "tips are not worn", "no cracks or bends", "pads are firm"]
+  },
+  "commode": {
+    "clean": ["wipe frame and arms", "wipe seat and lid", "wipe bucket holder", "wipe feet", "dry"],
+    "inspect": ["legs lock", "seat is firm", "arms are firm", "no cracks or rust"]
+  }
+}
