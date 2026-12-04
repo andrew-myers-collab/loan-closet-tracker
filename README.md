@@ -99,3 +99,7 @@ Stored: item id, category, a short note, state, a borrower code (such as `B-017`
 All data in this repository is synthetic. Item ids, borrower codes, and dates are made up.
 
 This tool records steps. It does not say that an item is clean or safe.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
